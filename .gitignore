@@ -1,0 +1,13 @@
+# Private working files: never publish
+BRIEF.md
+CHANGELOG.md
+.claude/
+reference/
+specs/
+prompts/
+*PRIVATE*
+**/01_Career_Master_File.md
+**/00_START_HERE_Context.md
+
+# System files
+.DS_Store
