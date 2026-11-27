@@ -2,7 +2,7 @@
 
 **Consistent campaign, ad set and ad names, unique tracking codes and ready-to-use tracking links, built in four taps instead of typed by hand.**
 
-Live demo: _link coming soon_ · Works without login · All data is made up
+Live demo: **[campaign-name-builder-one.vercel.app](https://campaign-name-builder-one.vercel.app)** · Works without login · All data is made up
 
 ![Review step: the name tree with colour-coded name parts, tracking code, lead-system label and link](docs/review-name-tree.jpg)
 
